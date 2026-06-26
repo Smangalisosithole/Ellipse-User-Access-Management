@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 260" width="240" height="260" role="img" aria-label="eThekwini Municipality logo">
+  <rect width="240" height="260" fill="#003366"/>
+  <!-- Dome outer curve -->
+  <path d="M 60 100 Q 60 50 120 40 Q 180 50 180 100" fill="none" stroke="white" stroke-width="8" stroke-linecap="round"/>
+  <!-- Dome vertical segments (5 lines) -->
+  <line x1="75" y1="100" x2="75" y2="165" stroke="white" stroke-width="5" stroke-linecap="round"/>
+  <line x1="97" y1="90" x2="97" y2="165" stroke="white" stroke-width="5" stroke-linecap="round"/>
+  <line x1="120" y1="87" x2="120" y2="165" stroke="white" stroke-width="5" stroke-linecap="round"/>
+  <line x1="143" y1="90" x2="143" y2="165" stroke="white" stroke-width="5" stroke-linecap="round"/>
+  <line x1="165" y1="100" x2="165" y2="165" stroke="white" stroke-width="5" stroke-linecap="round"/>
+  <!-- Horizontal bands on dome -->
+  <path d="M 70 105 Q 120 100 170 105" fill="none" stroke="white" stroke-width="4" stroke-linecap="round"/>
+  <path d="M 65 125 Q 120 120 175 125" fill="none" stroke="white" stroke-width="4" stroke-linecap="round"/>
+  <path d="M 62 145 Q 120 142 178 145" fill="none" stroke="white" stroke-width="4" stroke-linecap="round"/>
+  <!-- Base band -->
+  <rect x="60" y="165" width="120" height="16" fill="white" rx="2"/>
+  <!-- Finial -->
+  <circle cx="120" cy="42" r="7" fill="white"/>
+  <!-- Gradient fill -->
+  <defs>
+	<linearGradient id="domeGradientFile" x1="0%" y1="0%" x2="0%" y2="100%">
+	  <stop offset="0%" stop-color="#77c6e5" stop-opacity="1"/>
+	  <stop offset="100%" stop-color="#4ba3d1" stop-opacity="1"/>
+	</linearGradient>
+  </defs>
+  <path d="M 70 100 Q 70 60 120 50 Q 140 55 160 85 L 165 165 L 75 165 Z" fill="url(#domeGradientFile)" opacity="0.95"/>
+</svg>

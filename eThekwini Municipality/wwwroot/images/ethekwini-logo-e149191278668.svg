@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 420" width="360" height="420" role="img" aria-label="eThekwini Municipality logo">
+  <defs>
+	<linearGradient id="g1" x1="0%" x2="0%" y1="0%" y2="100%">
+	  <stop offset="0%" stop-color="#6fc8f5"/>
+	  <stop offset="100%" stop-color="#3aa0dd"/>
+	</linearGradient>
+	<style>
+	  .t { font-family: Arial, Helvetica, sans-serif; font-weight:700; fill: #ffffff; letter-spacing:2px }
+	</style>
+  </defs>
+
+  <!-- transparent background -->
+  <rect width="100%" height="100%" fill="none" />
+
+  <!-- dome shape -->
+  <g transform="translate(30,18)">
+	<path d="M150 40 C110 40 90 20 90 20 C90 20 70 40 70 80 C70 130 70 160 70 200 L230 200 C230 160 230 130 230 80 C230 40 210 20 210 20 C210 20 190 40 150 40 Z" fill="url(#g1)" stroke="#ffffff" stroke-width="10" stroke-linejoin="round"/>
+
+	<!-- dome ribs -->
+	<path d="M98 78 L98 190" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+	<path d="M118 70 L118 190" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+	<path d="M150 66 L150 190" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+	<path d="M182 70 L182 190" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+	<path d="M202 78 L202 190" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+
+	<!-- horizontal bands -->
+	<path d="M85 110 C120 100 180 100 225 110" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+	<path d="M82 135 C120 128 180 128 228 135" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+
+	<!-- base band -->
+	<rect x="85" y="188" width="130" height="22" fill="#ffffff" rx="3"/>
+
+	<!-- finial -->
+	<rect x="144" y="8" width="12" height="26" fill="#ffffff" rx="3"/>
+	<rect x="138" y="2" width="24" height="12" fill="#ffffff" rx="6"/>
+  </g>
+
+  <!-- text lines -->
+  <text x="50%" y="300" text-anchor="middle" class="t" style="font-size:34px">ETHEKWINI</text>
+  <text x="50%" y="350" text-anchor="middle" class="t" style="font-size:34px">MUNICIPALITY</text>
+</svg>

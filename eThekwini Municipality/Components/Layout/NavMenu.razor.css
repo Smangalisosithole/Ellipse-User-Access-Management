@@ -1,0 +1,205 @@
+/* Sidebar Header */
+.sidebar-header {
+	padding: 1.75rem 1rem 0.75rem;
+	text-align: center;
+	background: transparent;
+}
+
+.logo-section {
+	margin-bottom: 0.5rem;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-direction: column;
+	gap: 0.5rem;
+	padding-bottom: 0.5rem;
+}
+
+.logo-box {
+	width: 72px;
+	height: 72px;
+	background: #003366; /* same as sidebar */
+	border-radius: 6px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	box-shadow: inset 0 -2px 0 rgba(255,255,255,0.02);
+}
+
+.dome-logo {
+	width: 56px;
+	height: 56px;
+}
+
+.brand-text h3 {
+	margin: 0.5rem 0 0.25rem 0;
+	color: white;
+	font-size: 1rem;
+	font-weight: 600;
+	letter-spacing: 0.5px;
+}
+
+.brand-text p {
+	margin: 0;
+	color: rgba(255, 255, 255, 0.85);
+	font-size: 0.75rem;
+	letter-spacing: 0.3px;
+}
+
+/* ensure header and nav look as one panel */
+.sidebar-header.unified + .navbar-toggler,
+.sidebar-header.unified + .navbar-toggler + .nav-scrollable {
+	background: transparent;
+}
+
+
+
+/* Navigation */
+.navbar-toggler {
+	appearance: none;
+	cursor: pointer;
+	width: 3.5rem;
+	height: 2.5rem;
+	color: white;
+	position: absolute;
+	top: 0.5rem;
+	right: 1rem;
+	border: 1px solid rgba(255, 255, 255, 0.1);
+	background: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 0.55%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") no-repeat center/1.75rem rgba(255, 255, 255, 0.1);
+}
+
+.navbar-toggler:checked {
+	background-color: rgba(255, 255, 255, 0.5);
+}
+
+.nav {
+	padding: 1rem 0;
+}
+
+.nav-section-title {
+	color: rgba(255, 255, 255, 0.7);
+	font-size: 0.8rem;
+	font-weight: 600;
+	text-transform: uppercase;
+	padding: 1.5rem 1.5rem 0.75rem 1.5rem;
+	letter-spacing: 0.5px;
+}
+
+.nav-item {
+	font-size: 0.9rem;
+	padding: 0;
+}
+
+.nav-item ::deep .nav-link {
+	color: rgba(255, 255, 255, 0.85);
+	background: none;
+	border: none;
+	border-radius: 0;
+	height: 2.75rem;
+	display: flex;
+	align-items: center;
+	line-height: 2.75rem;
+	width: 100%;
+	padding: 0 1.5rem;
+	font-size: 0.95rem;
+	transition: all 0.2s ease;
+	border-right: 3px solid transparent;
+	gap: 0.75rem;
+}
+
+.nav-icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 1.25rem;
+	height: 1.25rem;
+	flex-shrink: 0;
+	color: currentColor;
+}
+
+.nav-item ::deep a.active {
+	background-color: rgba(0,0,0,0.35);
+	color: white;
+	border-right-color: #ffc107;
+	font-weight: 600;
+	box-shadow: inset -8px 0 0 rgba(0,0,0,0.05);
+}
+
+.nav-item ::deep .nav-link:hover {
+	background-color: rgba(255, 255, 255, 0.08);
+	color: white;
+}
+
+/* User Profile */
+.user-profile {
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	right: 0;
+	padding: 1rem 1.5rem;
+	border-top: 1px solid rgba(255, 255, 255, 0.1);
+	display: flex;
+	align-items: center;
+	gap: 0.75rem;
+	background-color: rgba(0, 0, 0, 0.1);
+}
+
+.profile-avatar {
+	width: 40px;
+	height: 40px;
+	border-radius: 50%;
+	background: linear-gradient(135deg, #4db8c4, #35a7b0);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	color: white;
+	font-weight: 600;
+	font-size: 0.9rem;
+	flex-shrink: 0;
+}
+
+.profile-info {
+	min-width: 0;
+	flex: 1;
+}
+
+.profile-name {
+	color: white;
+	font-size: 0.85rem;
+	font-weight: 500;
+	margin: 0;
+}
+
+.profile-role {
+	color: rgba(255, 255, 255, 0.7);
+	font-size: 0.7rem;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	margin: 0;
+}
+
+.nav-scrollable {
+	display: none;
+	position: relative;
+}
+
+.navbar-toggler:checked ~ .nav-scrollable {
+	display: block;
+}
+
+@media (min-width: 641px) {
+	.navbar-toggler {
+		display: none;
+	}
+
+	.nav-scrollable {
+		/* Never collapse the sidebar for wide screens */
+		display: block;
+		/* Allow sidebar to scroll for tall menus */
+		height: calc(100vh - 3.5rem);
+		overflow-y: auto;
+		position: relative;
+		padding-bottom: 120px;
+	}
+}

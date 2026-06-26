@@ -1,0 +1,44 @@
+﻿@inherits LayoutComponentBase
+
+<div class="page">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <NavMenu />
+    </aside>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Top Navigation Bar -->
+        <div class="top-row px-4">
+
+            <div class="top-row-left">
+                <h5 class="page-title">eThekwini Municipality</h5>
+            </div>
+
+            <div class="top-row-right">
+                <a href="https://www.durban.gov.za"
+                   target="_blank"
+                   class="about-link">
+                    About
+                </a>
+            </div>
+
+        </div>
+
+        <!-- Page Content -->
+        <article class="content px-4">
+            @Body
+        </article>
+
+    </main>
+
+</div>
+
+<!-- Blazor Error UI -->
+<div id="blazor-error-ui" data-nosnippet>
+    <span>An unhandled error has occurred.</span>
+    <a href="" class="reload">Reload</a>
+    <span class="dismiss">🗙</span>
+</div>
