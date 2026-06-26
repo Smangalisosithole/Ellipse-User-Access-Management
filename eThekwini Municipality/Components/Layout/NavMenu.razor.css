@@ -1,42 +1,39 @@
 /* Sidebar Header */
 .sidebar-header {
-	padding: 1.75rem 1rem 0.75rem;
-	text-align: center;
-	background: transparent;
-}
-
-.logo-section {
-	margin-bottom: 0.5rem;
+	padding: 1.25rem 1rem;
 	display: flex;
 	align-items: center;
-	justify-content: center;
-	flex-direction: column;
-	gap: 0.5rem;
-	padding-bottom: 0.5rem;
+	gap: 0.75rem;
+	background: #011a3a;
 }
 
 .logo-box {
-	width: 72px;
-	height: 72px;
-	background: #003366; /* same as sidebar */
+	width: 36px;
+	height: 36px;
+	background: #eab02f;
 	border-radius: 6px;
 	display: flex;
 	align-items: center;
 	justify-content: center;
-	box-shadow: inset 0 -2px 0 rgba(255,255,255,0.02);
+	flex-shrink: 0;
 }
 
 .dome-logo {
-	width: 56px;
-	height: 56px;
+	width: 28px;
+	height: 28px;
+	object-fit: contain;
+}
+
+.brand-text {
+	text-align: left;
 }
 
 .brand-text h3 {
-	margin: 0.5rem 0 0.25rem 0;
+	margin: 0;
 	color: white;
-	font-size: 1rem;
+	font-size: 0.9rem;
 	font-weight: 600;
-	letter-spacing: 0.5px;
+	line-height: 1.2;
 }
 
 .brand-text p {
@@ -45,14 +42,6 @@
 	font-size: 0.75rem;
 	letter-spacing: 0.3px;
 }
-
-/* ensure header and nav look as one panel */
-.sidebar-header.unified + .navbar-toggler,
-.sidebar-header.unified + .navbar-toggler + .nav-scrollable {
-	background: transparent;
-}
-
-
 
 /* Navigation */
 .navbar-toggler {
@@ -118,65 +107,15 @@
 }
 
 .nav-item ::deep a.active {
-	background-color: rgba(0,0,0,0.35);
+	background-color: rgba(255, 255, 255, 0.1);
 	color: white;
-	border-right-color: #ffc107;
+	border-right-color: #eab02f;
 	font-weight: 600;
-	box-shadow: inset -8px 0 0 rgba(0,0,0,0.05);
 }
 
 .nav-item ::deep .nav-link:hover {
-	background-color: rgba(255, 255, 255, 0.08);
+	background-color: rgba(255, 255, 255, 0.05);
 	color: white;
-}
-
-/* User Profile */
-.user-profile {
-	position: absolute;
-	bottom: 0;
-	left: 0;
-	right: 0;
-	padding: 1rem 1.5rem;
-	border-top: 1px solid rgba(255, 255, 255, 0.1);
-	display: flex;
-	align-items: center;
-	gap: 0.75rem;
-	background-color: rgba(0, 0, 0, 0.1);
-}
-
-.profile-avatar {
-	width: 40px;
-	height: 40px;
-	border-radius: 50%;
-	background: linear-gradient(135deg, #4db8c4, #35a7b0);
-	display: flex;
-	align-items: center;
-	justify-content: center;
-	color: white;
-	font-weight: 600;
-	font-size: 0.9rem;
-	flex-shrink: 0;
-}
-
-.profile-info {
-	min-width: 0;
-	flex: 1;
-}
-
-.profile-name {
-	color: white;
-	font-size: 0.85rem;
-	font-weight: 500;
-	margin: 0;
-}
-
-.profile-role {
-	color: rgba(255, 255, 255, 0.7);
-	font-size: 0.7rem;
-	white-space: nowrap;
-	overflow: hidden;
-	text-overflow: ellipsis;
-	margin: 0;
 }
 
 .nav-scrollable {
@@ -200,6 +139,5 @@
 		height: calc(100vh - 3.5rem);
 		overflow-y: auto;
 		position: relative;
-		padding-bottom: 120px;
 	}
 }
