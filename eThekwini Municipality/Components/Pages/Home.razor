@@ -1,395 +1,218 @@
-﻿@page "/"
+@page "/"
 
-<PageTitle>Dashboard</PageTitle>
+<PageTitle>Operations Dashboard</PageTitle>
 
-<div class="dashboard-container">
-    <!-- Header -->
+<div class="dashboard-wrapper">
+    <!-- Header Section -->
     <div class="dashboard-header">
-        <div class="header-left">
+        <div class="header-content">
             <div class="executive-label">EXECUTIVE OVERVIEW</div>
             <h1>Operations Dashboard</h1>
-            <p>Live status of user access lifecycle, contractor governance, and workflow performance across all environments.</p>
+            <p class="subtitle">Live status of user access lifecycle, contractor governance, and workflow performance across all environments.</p>
         </div>
-        <div class="search-bar">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <circle cx="11" cy="11" r="8"></circle>
-                <path d="m21 21-4.35-4.35"></path>
-            </svg>
-            <input type="text" placeholder="Search requests, contractors, employees..." />
-        </div>
-        <div class="action-buttons">
-            <button class="btn-export">Export PDF</button>
-            <button class="btn-new-request">New Request →</button>
+        <div class="header-actions">
+            <button class="btn-secondary">Export PDF</button>
+            <button class="btn-primary">New Request <span class="arrow">→</span></button>
         </div>
     </div>
 
-    <!-- KPI Cards - First Row -->
+    <!-- KPI Grid -->
     <div class="kpi-grid">
+        <!-- Total Requests -->
         <div class="kpi-card">
-            <div class="kpi-content">
-                <h3>Total Requests</h3>
+            <div class="kpi-info">
+                <span class="kpi-label">TOTAL REQUESTS</span>
                 <div class="kpi-value">1,847</div>
-                <div class="kpi-change">📈 +12.4%</div>
+                <div class="kpi-trend trend-up">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg>
+                    +12.4%
+                </div>
             </div>
-            <div class="kpi-icon icon-blue">📋</div>
+            <div class="kpi-icon-box bg-blue">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+            </div>
         </div>
 
+        <!-- Pending Approvals -->
         <div class="kpi-card">
-            <div class="kpi-content">
-                <h3>Pending Approvals</h3>
+            <div class="kpi-info">
+                <span class="kpi-label">PENDING APPROVALS</span>
                 <div class="kpi-value">42</div>
-                <div class="kpi-change">⚠️ 5 overdue</div>
+                <div class="kpi-trend trend-warning">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+                    5 overdue
+                </div>
             </div>
-            <div class="kpi-icon icon-orange">⏱️</div>
+            <div class="kpi-icon-box bg-orange">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            </div>
         </div>
 
+        <!-- Approved -->
         <div class="kpi-card">
-            <div class="kpi-content">
-                <h3>Approved</h3>
+            <div class="kpi-info">
+                <span class="kpi-label">APPROVED</span>
                 <div class="kpi-value">1,623</div>
-                <div class="kpi-change">📈 +8.1%</div>
+                <div class="kpi-trend trend-up">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg>
+                    +8.1%
+                </div>
             </div>
-            <div class="kpi-icon icon-green">✓</div>
+            <div class="kpi-icon-box bg-green">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+            </div>
         </div>
 
+        <!-- Rejected -->
         <div class="kpi-card">
-            <div class="kpi-content">
-                <h3>Rejected</h3>
+            <div class="kpi-info">
+                <span class="kpi-label">REJECTED</span>
                 <div class="kpi-value">96</div>
-                <div class="kpi-change">📉 -2.0%</div>
+                <div class="kpi-trend trend-down">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 18 13.5 8.5 8.5 13.5 1 6"></polyline><polyline points="17 18 23 18 23 12"></polyline></svg>
+                    -2.0%
+                </div>
             </div>
-            <div class="kpi-icon icon-red">✕</div>
+            <div class="kpi-icon-box bg-red">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="15" y1="9" x2="9" y2="15"></line><line x1="9" y1="9" x2="15" y2="15"></line></svg>
+            </div>
         </div>
-    </div>
 
-    <!-- KPI Cards - Second Row -->
-    <div class="kpi-grid">
+        <!-- Active Contractors -->
         <div class="kpi-card">
-            <div class="kpi-content">
-                <h3>Active Contractors</h3>
+            <div class="kpi-info">
+                <span class="kpi-label">ACTIVE CONTRACTORS</span>
                 <div class="kpi-value">128</div>
-                <div class="kpi-change">📈 +4</div>
+                <div class="kpi-trend trend-up">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg>
+                    +4
+                </div>
             </div>
-            <div class="kpi-icon icon-green">👥</div>
+            <div class="kpi-icon-box bg-teal">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+            </div>
         </div>
 
+        <!-- Expiring (30D) -->
         <div class="kpi-card">
-            <div class="kpi-content">
-                <h3>Expiring (30D)</h3>
+            <div class="kpi-info">
+                <span class="kpi-label">EXPIRING (30D)</span>
                 <div class="kpi-value">14</div>
-                <div class="kpi-change">⚠️ Action required</div>
+                <div class="kpi-trend trend-warning">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+                    Action required
+                </div>
             </div>
-            <div class="kpi-icon icon-orange">⏳</div>
+            <div class="kpi-icon-box bg-orange">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+            </div>
         </div>
 
+        <!-- Expired Access -->
         <div class="kpi-card">
-            <div class="kpi-content">
-                <h3>Expired Access</h3>
+            <div class="kpi-info">
+                <span class="kpi-label">EXPIRED ACCESS</span>
                 <div class="kpi-value">7</div>
-                <div class="kpi-change">🔒 Auto-revoked</div>
+                <div class="kpi-trend trend-revoked">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                    Auto-revoked
+                </div>
             </div>
-            <div class="kpi-icon icon-red">🔐</div>
+            <div class="kpi-icon-box bg-red">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
+            </div>
         </div>
 
+        <!-- Active Users -->
         <div class="kpi-card">
-            <div class="kpi-content">
-                <h3>Active Users</h3>
+            <div class="kpi-info">
+                <span class="kpi-label">ACTIVE USERS</span>
                 <div class="kpi-value">4,218</div>
-                <div class="kpi-change">📊 Across all envs</div>
-            </div>
-            <div class="kpi-icon icon-blue">👨‍💼</div>
-        </div>
-    </div>
-
-    <!-- Charts -->
-    <div class="charts-grid">
-        <!-- Monthly Trends -->
-        <div class="chart-card">
-            <h3 class="chart-title">Monthly Trends</h3>
-            <p class="chart-subtitle">Access requests vs new contractor onboardings</p>
-            <svg viewBox="0 0 400 280" xmlns="http://www.w3.org/2000/svg">
-                <!-- Grid -->
-                <line x1="50" y1="30" x2="50" y2="240" stroke="#e0e0e0" stroke-width="1"/>
-                <line x1="50" y1="240" x2="380" y2="240" stroke="#e0e0e0" stroke-width="1"/>
-
-                <!-- Y-axis labels -->
-                <text x="35" y="245" font-size="12" fill="#999">0</text>
-                <text x="25" y="190" font-size="12" fill="#999">75</text>
-                <text x="20" y="135" font-size="12" fill="#999">150</text>
-                <text x="20" y="85" font-size="12" fill="#999">225</text>
-                <text x="20" y="35" font-size="12" fill="#999">300</text>
-
-                <!-- X-axis labels -->
-                <text x="60" y="260" font-size="12" fill="#999" text-anchor="middle">Jan</text>
-                <text x="120" y="260" font-size="12" fill="#999" text-anchor="middle">Feb</text>
-                <text x="180" y="260" font-size="12" fill="#999" text-anchor="middle">Mar</text>
-                <text x="240" y="260" font-size="12" fill="#999" text-anchor="middle">Apr</text>
-                <text x="300" y="260" font-size="12" fill="#999" text-anchor="middle">May</text>
-                <text x="360" y="260" font-size="12" fill="#999" text-anchor="middle">Jun</text>
-
-                <!-- Line 1 (Requests) - Dark Blue -->
-                <polyline points="60,200 120,170 180,150 240,120 300,85 360,30" fill="none" stroke="#003366" stroke-width="2"/>
-                <circle cx="60" cy="200" r="4" fill="#003366"/>
-                <circle cx="120" cy="170" r="4" fill="#003366"/>
-                <circle cx="180" cy="150" r="4" fill="#003366"/>
-                <circle cx="240" cy="120" r="4" fill="#003366"/>
-                <circle cx="300" cy="85" r="4" fill="#003366"/>
-                <circle cx="360" cy="30" r="4" fill="#003366"/>
-
-                <!-- Line 2 (Contractors) - Orange -->
-                <polyline points="60,210 120,200 180,195 240,190 300,185 360,180" fill="none" stroke="#ffc107" stroke-width="2"/>
-                <circle cx="60" cy="210" r="4" fill="#ffc107"/>
-                <circle cx="120" cy="200" r="4" fill="#ffc107"/>
-                <circle cx="180" cy="195" r="4" fill="#ffc107"/>
-                <circle cx="240" cy="190" r="4" fill="#ffc107"/>
-                <circle cx="300" cy="185" r="4" fill="#ffc107"/>
-                <circle cx="360" cy="180" r="4" fill="#ffc107"/>
-
-                <!-- Legend -->
-                <circle cx="80" cy="270" r="3" fill="#003366"/>
-                <text x="90" y="274" font-size="12" fill="#333">requests</text>
-
-                <circle cx="200" cy="270" r="3" fill="#ffc107"/>
-                <text x="210" y="274" font-size="12" fill="#333">contractors</text>
-            </svg>
-        </div>
-
-        <!-- Average Approval Time -->
-        <div class="chart-card">
-            <h3 class="chart-title">Average Approval Time</h3>
-            <p class="chart-subtitle">Hours from submission to final approval</p>
-            <svg viewBox="0 0 400 280" xmlns="http://www.w3.org/2000/svg">
-                <!-- Grid -->
-                <line x1="50" y1="30" x2="50" y2="240" stroke="#e0e0e0" stroke-width="1"/>
-                <line x1="50" y1="240" x2="380" y2="240" stroke="#e0e0e0" stroke-width="1"/>
-
-                <!-- Y-axis labels -->
-                <text x="35" y="245" font-size="12" fill="#999">0</text>
-                <text x="32" y="190" font-size="12" fill="#999">5</text>
-                <text x="27" y="135" font-size="12" fill="#999">10</text>
-                <text x="27" y="85" font-size="12" fill="#999">15</text>
-                <text x="27" y="35" font-size="12" fill="#999">20</text>
-
-                <!-- Bars -->
-                <rect x="55" y="150" width="40" height="90" fill="#4db8c4" opacity="0.8"/>
-                <text x="75" y="260" font-size="12" fill="#999" text-anchor="middle">W22</text>
-                <text x="75" y="220" font-size="11" fill="#666" text-anchor="middle">19h</text>
-
-                <rect x="115" y="165" width="40" height="75" fill="#4db8c4" opacity="0.8"/>
-                <text x="135" y="260" font-size="12" fill="#999" text-anchor="middle">W23</text>
-                <text x="135" y="220" font-size="11" fill="#666" text-anchor="middle">16h</text>
-
-                <rect x="175" y="170" width="40" height="70" fill="#4db8c4" opacity="0.8"/>
-                <text x="195" y="260" font-size="12" fill="#999" text-anchor="middle">W24</text>
-                <text x="195" y="220" font-size="11" fill="#666" text-anchor="middle">15h</text>
-
-                <rect x="235" y="180" width="40" height="60" fill="#4db8c4" opacity="0.8"/>
-                <text x="255" y="260" font-size="12" fill="#999" text-anchor="middle">W25</text>
-                <text x="255" y="220" font-size="11" fill="#666" text-anchor="middle">12h</text>
-
-                <rect x="295" y="185" width="40" height="55" fill="#4db8c4" opacity="0.8"/>
-                <text x="315" y="260" font-size="12" fill="#999" text-anchor="middle">W26</text>
-                <text x="315" y="220" font-size="11" fill="#666" text-anchor="middle">11h</text>
-            </svg>
-        </div>
-    </div>
-
-    <!-- Tables Row -->
-    <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 2rem; margin-bottom: 2rem;">
-        <!-- Recent Access Requests -->
-        <div class="table-container">
-            <div class="table-header">
-                <div>
-                    <h3 class="table-title">Recent Access Requests</h3>
-                    <p class="table-subtitle">Latest submissions across all environments</p>
-                </div>
-                <a href="#" class="view-all-link">View all →</a>
-            </div>
-
-            <table>
-                <thead>
-                    <tr>
-                        <th>Request</th>
-                        <th>Employee</th>
-                        <th>Type</th>
-                        <th>Env</th>
-                        <th>Status</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td class="request-id">EUR-2025-001547</td>
-                        <td>
-                            <div class="employee-name">Thandiwe Mkhize</div>
-                            <div class="employee-dept">Water & Sanitation</div>
-                        </td>
-                        <td>New User</td>
-                        <td>Production</td>
-                        <td><span class="status-badge status-pending">● Pending</span></td>
-                    </tr>
-                    <tr>
-                        <td class="request-id">EUR-2025-001548</td>
-                        <td>
-                            <div class="employee-name">Sipho Dlamini</div>
-                            <div class="employee-dept">Finance</div>
-                        </td>
-                        <td>Amendment</td>
-                        <td>Production</td>
-                        <td><span class="status-badge status-approved">● Approved</span></td>
-                    </tr>
-                    <tr>
-                        <td class="request-id">EUR-2025-001549</td>
-                        <td>
-                            <div class="employee-name">Nomvula Zulu</div>
-                            <div class="employee-dept">Electricity</div>
-                        </td>
-                        <td>Acting Position</td>
-                        <td>Production</td>
-                        <td><span class="status-badge status-in-progress">● In Progress</span></td>
-                    </tr>
-                    <tr>
-                        <td class="request-id">EUR-2025-001550</td>
-                        <td>
-                            <div class="employee-name">Rajesh Pillay</div>
-                            <div class="employee-dept">ICT</div>
-                        </td>
-                        <td>Temporary Access</td>
-                        <td>Test</td>
-                        <td><span class="status-badge status-approved">● Approved</span></td>
-                    </tr>
-                    <tr>
-                        <td class="request-id">EUR-2025-001551</td>
-                        <td>
-                            <div class="employee-name">Lerato Khumalo</div>
-                            <div class="employee-dept">Human Resources</div>
-                        </td>
-                        <td>Removal</td>
-                        <td>Production</td>
-                        <td><span class="status-badge status-rejected">● Rejected</span></td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
-
-        <!-- Expiry Alerts -->
-        <div class="expiry-alerts">
-            <div class="table-header" style="margin-bottom: 1.5rem;">
-                <h3 class="table-title">Expiry Alerts</h3>
-                <p class="table-subtitle" style="font-size: 0.8rem;">Contractors needing action</p>
-            </div>
-
-            <div class="expiry-item">
-                <div class="alert-item">
-                    <div class="alert-icon alert-warning">⚠️</div>
-                    <div class="alert-content">
-                        <h4>James van der Merwe</h4>
-                        <p>Aurecon Engineering</p>
-                        <p class="alert-time">Expires in 21 days</p>
-                    </div>
+                <div class="kpi-trend trend-blue">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg>
+                    Across all envs
                 </div>
             </div>
-
-            <div class="expiry-item">
-                <div class="alert-item">
-                    <div class="alert-icon alert-warning">⚠️</div>
-                    <div class="alert-content">
-                        <h4>Themba Sithole</h4>
-                        <p>Bytes Technology</p>
-                        <p class="alert-time">Expires in 6 days</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="expiry-item">
-                <div class="alert-item">
-                    <div class="alert-icon alert-danger">⚠️</div>
-                    <div class="alert-content">
-                        <h4>Sarah Naidoo</h4>
-                        <p>Deloitte Consulting</p>
-                        <p class="alert-time">Expired 24d ago</p>
-                    </div>
-                </div>
+            <div class="kpi-icon-box bg-teal">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
             </div>
         </div>
     </div>
 
-    <!-- Department Chart -->
-    <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 2rem;">
-        <div class="chart-card">
-            <h3 class="chart-title">Access Requests by Department</h3>
-            <p class="chart-subtitle">Trailing 30 days</p>
-            <svg viewBox="0 0 450 300" xmlns="http://www.w3.org/2000/svg">
-                <!-- Y-axis -->
-                <line x1="60" y1="20" x2="60" y2="240" stroke="#e0e0e0" stroke-width="1"/>
-                <!-- X-axis -->
-                <line x1="60" y1="240" x2="430" y2="240" stroke="#e0e0e0" stroke-width="1"/>
+    <!-- Charts Section -->
+    <div class="charts-section">
+        <div class="chart-container department-chart">
+            <div class="chart-header">
+                <h3>Access Requests by Department</h3>
+                <span class="chart-subtitle">Trailing 90 days</span>
+            </div>
+            <div class="bar-chart">
+                <svg viewBox="0 0 800 300">
+                    <!-- Grid Lines -->
+                    <line x1="50" y1="50" x2="750" y2="50" stroke="#f1f5f9" stroke-width="1"/>
+                    <line x1="50" y1="100" x2="750" y2="100" stroke="#f1f5f9" stroke-width="1"/>
+                    <line x1="50" y1="150" x2="750" y2="150" stroke="#f1f5f9" stroke-width="1"/>
+                    <line x1="50" y1="200" x2="750" y2="200" stroke="#f1f5f9" stroke-width="1"/>
+                    <line x1="50" y1="250" x2="750" y2="250" stroke="#f1f5f9" stroke-width="1"/>
 
-                <!-- Y-axis labels -->
-                <text x="45" y="245" font-size="11" fill="#999" text-anchor="end">0</text>
-                <text x="45" y="200" font-size="11" fill="#999" text-anchor="end">150</text>
-                <text x="45" y="155" font-size="11" fill="#999" text-anchor="end">300</text>
-                <text x="45" y="110" font-size="11" fill="#999" text-anchor="end">450</text>
-                <text x="45" y="65" font-size="11" fill="#999" text-anchor="end">600</text>
+                    <!-- Y Axis Labels -->
+                    <text x="40" y="255" font-size="12" fill="#94a3b8" text-anchor="end">0</text>
+                    <text x="40" y="155" font-size="12" fill="#94a3b8" text-anchor="end">300</text>
+                    <text x="40" y="55" font-size="12" fill="#94a3b8" text-anchor="end">600</text>
 
-                <!-- Bars -->
-                <rect x="70" y="140" width="35" height="100" fill="#003366"/>
-                <text x="87" y="260" font-size="10" fill="#666" text-anchor="middle">Water & Sani...</text>
-                <text x="87" y="255" font-size="10" fill="#333" text-anchor="middle" font-weight="500">305</text>
+                    <!-- Bars -->
+                    <rect x="80" y="140" width="40" height="110" rx="4" fill="#011a3a"/>
+                    <text x="100" y="275" font-size="11" fill="#64748b" text-anchor="middle">Water & Sani...</text>
 
-                <rect x="115" y="160" width="35" height="80" fill="#003366"/>
-                <text x="132" y="260" font-size="10" fill="#666" text-anchor="middle">Electricity</text>
-                <text x="132" y="255" font-size="10" fill="#333" text-anchor="middle" font-weight="500">245</text>
+                    <rect x="170" y="160" width="40" height="90" rx="4" fill="#011a3a"/>
+                    <text x="190" y="275" font-size="11" fill="#64748b" text-anchor="middle">Electricity</text>
 
-                <rect x="160" y="175" width="35" height="65" fill="#003366"/>
-                <text x="177" y="260" font-size="10" fill="#666" text-anchor="middle">Finance</text>
-                <text x="177" y="255" font-size="10" fill="#333" text-anchor="middle" font-weight="500">185</text>
+                    <rect x="260" y="175" width="40" height="75" rx="4" fill="#011a3a"/>
+                    <text x="280" y="275" font-size="11" fill="#64748b" text-anchor="middle">Finance</text>
 
-                <rect x="205" y="185" width="35" height="55" fill="#003366"/>
-                <text x="222" y="260" font-size="10" fill="#666" text-anchor="middle">Human Resour...</text>
-                <text x="222" y="255" font-size="10" fill="#333" text-anchor="middle" font-weight="500">155</text>
+                    <rect x="350" y="185" width="40" height="65" rx="4" fill="#011a3a"/>
+                    <text x="370" y="275" font-size="11" fill="#64748b" text-anchor="middle">Human Resour...</text>
 
-                <rect x="250" y="95" width="35" height="145" fill="#003366"/>
-                <text x="267" y="260" font-size="10" fill="#666" text-anchor="middle">ICT</text>
-                <text x="267" y="255" font-size="10" fill="#333" text-anchor="middle" font-weight="500">415</text>
+                    <rect x="440" y="95" width="40" height="155" rx="4" fill="#011a3a"/>
+                    <text x="460" y="275" font-size="11" fill="#64748b" text-anchor="middle">ICT</text>
 
-                <rect x="295" y="170" width="35" height="70" fill="#003366"/>
-                <text x="312" y="260" font-size="10" fill="#666" text-anchor="middle">City Health</text>
-                <text x="312" y="255" font-size="10" fill="#333" text-anchor="middle" font-weight="500">205</text>
+                    <rect x="530" y="170" width="40" height="80" rx="4" fill="#011a3a"/>
+                    <text x="550" y="275" font-size="11" fill="#64748b" text-anchor="middle">City Health</text>
 
-                <rect x="340" y="150" width="35" height="90" fill="#003366"/>
-                <text x="357" y="260" font-size="10" fill="#666" text-anchor="middle">Engineering</text>
-                <text x="357" y="255" font-size="10" fill="#333" text-anchor="middle" font-weight="500">275</text>
+                    <rect x="620" y="150" width="40" height="100" rx="4" fill="#011a3a"/>
+                    <text x="640" y="275" font-size="11" fill="#64748b" text-anchor="middle">Engineering</text>
 
-                <rect x="385" y="180" width="35" height="60" fill="#003366"/>
-                <text x="402" y="260" font-size="10" fill="#666" text-anchor="middle">Community Se...</text>
-                <text x="402" y="255" font-size="10" fill="#333" text-anchor="middle" font-weight="500">175</text>
-            </svg>
+                    <rect x="710" y="180" width="40" height="70" rx="4" fill="#011a3a"/>
+                    <text x="730" y="275" font-size="11" fill="#64748b" text-anchor="middle">Community Se...</text>
+                </svg>
+            </div>
         </div>
 
-        <!-- Environment Distribution -->
-        <div class="chart-card">
-            <h3 class="chart-title">By Environment</h3>
-            <p class="chart-subtitle">Distribution of all requests</p>
-            <svg viewBox="0 0 250 250" xmlns="http://www.w3.org/2000/svg" style="margin: 2rem auto; display: block;">
-                <!-- Pie Chart -->
-                <circle cx="125" cy="125" r="80" fill="none" stroke="#003366" stroke-width="30" stroke-dasharray="125.6 401.92" stroke-dashoffset="0"/>
-                <circle cx="125" cy="125" r="80" fill="none" stroke="#4db8c4" stroke-width="30" stroke-dasharray="80 401.92" stroke-dashoffset="-125.6" transform="rotate(0 125 125)"/>
-                <circle cx="125" cy="125" r="80" fill="none" stroke="#ffc107" stroke-width="30" stroke-dasharray="50 401.92" stroke-dashoffset="-205.6" transform="rotate(0 125 125)"/>
-
-                <!-- Center circle -->
-                <circle cx="125" cy="125" r="50" fill="white"/>
-
-                <!-- Legend -->
-                <rect x="20" y="200" width="12" height="12" fill="#003366"/>
-                <text x="38" y="210" font-size="11" fill="#333">Production</text>
-
-                <rect x="20" y="225" width="12" height="12" fill="#4db8c4"/>
-                <text x="38" y="235" font-size="11" fill="#333">Test</text>
-
-                <rect x="20" y="250" width="12" height="12" fill="#ffc107"/>
-                <text x="38" y="260" font-size="11" fill="#333">Development</text>
-            </svg>
+        <div class="chart-container environment-chart">
+            <div class="chart-header-group">
+                <div class="chart-header">
+                    <h3>By Environment</h3>
+                    <span class="chart-subtitle">Distribution of all requests</span>
+                </div>
+                <div class="donut-legend">
+                    <div class="legend-item"><span class="dot prod"></span> Production</div>
+                    <div class="legend-item"><span class="dot test"></span> Test</div>
+                    <div class="legend-item"><span class="dot dev"></span> Development</div>
+                </div>
+            </div>
+            <div class="donut-box">
+                <div class="donut-svg">
+                    <svg viewBox="0 0 200 200">
+                        <circle cx="100" cy="100" r="70" fill="none" stroke="#f1f5f9" stroke-width="25"/>
+                        <circle cx="100" cy="100" r="70" fill="none" stroke="#011a3a" stroke-width="25"
+                                stroke-dasharray="263.9 439.8" stroke-dashoffset="0" transform="rotate(-90 100 100)"/>
+                        <circle cx="100" cy="100" r="70" fill="none" stroke="#4db8c4" stroke-width="25"
+                                stroke-dasharray="109.9 439.8" stroke-dashoffset="-263.9" transform="rotate(-90 100 100)"/>
+                        <circle cx="100" cy="100" r="70" fill="none" stroke="#eab02f" stroke-width="25"
+                                stroke-dasharray="66.0 439.8" stroke-dashoffset="-373.8" transform="rotate(-90 100 100)"/>
+                    </svg>
+                </div>
+            </div>
         </div>
     </div>
 </div>
-
